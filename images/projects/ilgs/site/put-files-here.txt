@@ -1,0 +1,1 @@
+Upload images for ilgs (site) into this folder. You can leave this text file here.
