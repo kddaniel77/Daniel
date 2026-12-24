@@ -174,3 +174,22 @@ body:has(dialog[open]) { overflow: hidden; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ===== Brighter theme. Delete everything below to return to the original look ===== */
+:root { --navy: #06283D; --sage: #F2B134; --olive: #2A9D8F; --olive-text: #14685E; --paper: #FFF8EC;
+  --serif: "Playfair Display", Georgia, "Times New Roman", serif; --sans: Poppins, "Segoe UI", Helvetica, Arial, sans-serif; }
+.top { background: rgba(6,40,61,.95); border-bottom: 3px solid var(--sage); }
+h1, h2 { font-weight: 800; }
+h3 { font-weight: 700; }
+.hero h1 { font-size: clamp(2.6rem, 6.6vw, 5.8rem); }
+.grid-lines path, .bubbles circle { stroke: #2A9D8F; }
+.planes .p1 { fill: #E76F51; opacity: .75; }
+.planes .p2 { fill: #2A9D8F; opacity: .8; }
+.planes .p3 { fill: #F2B134; opacity: .7; }
+.sage { background: #F2B134; }
+.ph { background: #0B3A55; }
+.eyebrow::before { content: ""; display: inline-block; width: 36px; height: 3px; margin-right: 12px; vertical-align: middle; background: #E76F51; }
+.timeline > li > div + div::before { background: #E76F51; }
+.cells > div { border-top: 6px solid #2A9D8F; }
+.cells > div:nth-child(2) { border-top-color: #E76F51; }
+.cells > div:nth-child(3) { border-top-color: #F2B134; }
